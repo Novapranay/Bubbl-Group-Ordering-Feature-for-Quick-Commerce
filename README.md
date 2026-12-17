@@ -10,6 +10,7 @@ Friends in one hostel form a squad and share one delivery, so small orders stop 
 
 | Folder | Contents |
 |---|---|
+| `brief/` | The capstone problem statements |
 | `deliverables/` | Slide deck (`bubbl_deck.pptx`) and the written deliverables (`bubbl_deliverables.docx`) |
 | `notes/` | Research notes, survey results (anonymised), test script, testing note and drafts |
 | `prototype/` | The two Figma plugins used to build the prototype |
