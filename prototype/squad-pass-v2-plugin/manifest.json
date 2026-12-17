@@ -1,0 +1,12 @@
+{
+  "name": "Squad Pass – v2 (background squad + images)",
+  "id": "squad-pass-v2-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://images.unsplash.com"],
+    "reasoning": "Loads free Unsplash food photos for the product cards."
+  }
+}

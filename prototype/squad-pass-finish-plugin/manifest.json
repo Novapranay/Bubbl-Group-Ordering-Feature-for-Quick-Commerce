@@ -1,0 +1,9 @@
+{
+  "name": "Squad Pass – finish build",
+  "id": "squad-pass-finish-build-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}
